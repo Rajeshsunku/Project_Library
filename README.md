@@ -62,4 +62,3 @@ Database integration (SQLite/MySQL)
 📌 Author (Rajesh sunku)
 
 Developed Project to demonstrate Python OOP concepts in a real-world system.
-Made for development project at college - to show Python OOP concepts in a real world program.
